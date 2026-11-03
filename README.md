@@ -25,11 +25,11 @@
 
 ### Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Building an RC Electric Gokart from Scratch - The Mainboard](https://eliferrara.com/blog/gokart-mainboard)
 - [Falcon Core: The generational improvement to Falcon Flight](https://eliferrara.com/blog/falcon-core)
 - [Building a Standalone Digital Microscope with the Pi HQ Camera](https://eliferrara.com/blog/hqcam)
 - [Designing and Manufacturing a Custom PCB for a Micro Blimp](https://eliferrara.com/blog/falcon-flight)
 - [Building a Distributed Computing Cluster with Udoo Quads](https://eliferrara.com/blog/distributed-computing)
-- [How I Built a Thermal Camera from Scratch](https://eliferrara.com/blog/thermal-camera)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
