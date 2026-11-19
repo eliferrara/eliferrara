@@ -4,7 +4,7 @@
             srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=1500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=60&lines=Hi+%F0%9F%91%8B%2C+I'm+Eli+Ferrara.">
     <source media="(prefers-color-scheme: light)" 
             srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=1500&pause=1000&color=111111&center=true&vCenter=true&repeat=false&width=600&height=60&lines=Hi+%F0%9F%91%8B%2C+I'm+Eli+Ferrara.">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=1500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=60&lines=Hi+%F0%9F%91%8B%2C+I'm+Eli+Ferrara." />
+    <img src="https://readme-typing-svg.demolab.cofont=Fira+Code&size=36&duration=1500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=60&lines=Hi+%F0%9F%91%8B%2C+I'm+Eli+Ferrara." />
   </picture>
 </div>
 
@@ -15,7 +15,7 @@
 
 - 🌱 I'm currently learning **Reinforcement Learning and analog IC design**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Ballistyxx](https://github.com/Ballistyxx)
+- 👨‍💻 All of my projects are available at [https://github.com/eliferrara](https://github.com/eliferrara)
 
 - 📝 I regularly write articles on [eliferrara.com](https://eliferrara.com)
 
@@ -42,4 +42,4 @@
 
 [![My Skills](https://skillicons.dev/icons?i=arduino,bash,css,git,html,java,kubernetes,linux,opencv,py,pytorch,react&theme=dark)](https://skillicons.dev)
 
-[![Top Languages](https://readme-stats-psi-taupe.vercel.app/api/top-langs/?username=Ballistyxx&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://readme-stats-psi-taupe.vercel.app/api/top-langs/?username=eliferrara&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
