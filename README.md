@@ -9,15 +9,15 @@
 </div>
 
 
-<h3 align="center">An aspiring ECE High Schooler with interests in circuit design and CAD</h3>
+<h3 align="center">EE @ GT working in circuit and analog IC design</h3>
 
-- 🔭 I'm currently working on a custom electric go-cart circuit board
+- 🔭 I'm currently working on a 2RW SRAM macro @ [SiliconJackets](https://siliconjackets.gt)
 
-- 🌱 I'm currently learning **Reinforcement Learning and analog IC design**
+- 🌱 I'm currently learning **analog IC design + verification**
 
 - 👨‍💻 All of my projects are available at [https://github.com/eliferrara](https://github.com/eliferrara)
 
-- 📝 I regularly write articles on [eliferrara.com](https://eliferrara.com)
+- 📝 I regularly write articles on [eliferrara.com](https://eliferrara.com/blog)
 
 - 💬 Ask me about **CAD, Circuit Design, and Robotics**
 
